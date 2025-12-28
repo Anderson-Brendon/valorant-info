@@ -1,5 +1,6 @@
 import { useParams } from "react-router";
 import { useEffect, useState } from "react";
+import { Loader } from "../loader/Loader";
 
 let weapon: any;
 
@@ -24,13 +25,13 @@ export function WeaponInfo() {
         getWeapon(uuid).then(r => setWeapon(r)).finally(() => {setLoading(false)});
     }, [uuid])
 
-    if (loading) return (<><p>is Loading ...</p></>)
+    if (loading) return (<Loader />)
 
     return (<>
         <header>
             <h1>{weapon.displayName}</h1>
             <img src={weapon.displayIcon} />
-            <p>Gun type: {weapon.shopData.category}</p>
+            <p>Gun type: {weapon.shopData.categoryText}</p>
             <p>In game cost: {weapon.shopData.cost}</p>
         </header>
         <div>

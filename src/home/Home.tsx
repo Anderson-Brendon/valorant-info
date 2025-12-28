@@ -1,8 +1,11 @@
 import { EndPointCard } from '../endpoint-card/EndPointCard';
 
 let endPointsList = [
-    { name: "Weapons", description: "Data about available in-game guns", imgSrc: "/icons/rifle.png", route:"" },
-    { name: "Skins", description: "Check info about weapon skin", imgSrc: "/icons/rifle.png", route: "" }
+    { name: "Weapons and Skins", description: "Data about available in-game guns", imgSrc: "/icons/rifle.png", route:"" }
+    //{ name: "Bundles", description: "Check info about weapon skin", imgSrc: "/icons/rifle.png", route: "" },
+    //{ name: "Agents", description: "Check info about weapon skin", imgSrc: "/icons/rifle.png", route: "" },
+    //{ name: "Maps", description: "Check info about weapon skin", imgSrc: "/icons/rifle.png", route: "" },
+    //{ name: "Buddies", description: "Check info about weapon skin", imgSrc: "/icons/rifle.png", route: "" },
 ]
 
 let endPointcards = endPointsList.map(e =>
@@ -15,7 +18,7 @@ export function Home() {
         <header>
             <h1>Valorant info</h1>
         </header>
-        <section className='flex flex-col justify-center m-12'>
+        <section className='flex justify-center m-12'>
             {endPointcards}
         </section>
     </>)

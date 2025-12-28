@@ -9,7 +9,7 @@ export function WeaponCard({ weapon }) {
             <Link to={`/weapon-info/${weapon.uuid}`} >
                 <p>Details</p>
             </Link>
-            <Link to={`/weapon-info/${weapon.uuid}`} >
+            <Link to={`/weapon/skins/${weapon.uuid}`} >
                 <p>Skins list</p>
             </Link>
         </div>

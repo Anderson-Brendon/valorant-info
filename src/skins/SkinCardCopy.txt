@@ -1,0 +1,17 @@
+import { Link } from "react-router";
+
+function weaponHasVideos(levels: any) {
+    return levels[0].streamedVideo != null
+}
+
+export function SkinCard({ skin }: any) {
+    return (
+        <div>
+            <p >{skin.displayName}</p>
+            <img src={skin.displayIcon} alt="" />
+            <Link key={skin.uuid} to={`/weapon/skin-info/${skin.uuid}`} state={skin}>
+                <p>Check levels(if possible)</p>
+            </Link>
+        </div>
+    )
+}//only showw the button sto check levels if it exist videos for it
