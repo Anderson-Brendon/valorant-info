@@ -22,8 +22,8 @@ export default function WeaponsListing() {
 
     return (
         <>
-            <h1>Weapon listing</h1>
-            <div>
+            <h1 className="mt-4 mb-12">Weapons</h1>
+            <div className="flex flex-wrap justify-evenly items-end">
             {weaponCardList}
             </div>
         </>

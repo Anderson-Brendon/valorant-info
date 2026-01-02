@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router";
+import { useLocation, useParams } from "react-router";
 import { SkinCard } from "./SkinCard";
 import { Loader } from "../loader/Loader";
 
@@ -22,6 +22,10 @@ export function SkinListing() {
 
     const [loading, setLoading] = useState(true);
 
+    const location = useLocation();
+
+    const displayName = location.state;
+
     useEffect(() => {
         getSkinsFromWeapon(uuid).then(s => setSkinList(s)).finally(() => { setLoading(false) })
     }, [uuid])
@@ -32,9 +36,10 @@ export function SkinListing() {
         <SkinCard key={s.uuid} skin={s} />
     )
 
-    return (<>
-        <h1>skins listing</h1>
-        <section>
+    return (
+    <>
+        <h1 className="mt-4 mb-12">{displayName} Skins</h1>
+        <section className="flex flex-wrap justify-evenly items-center">
             {skins}
         </section>
     </>

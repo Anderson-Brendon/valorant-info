@@ -35,11 +35,12 @@ export function VideoCarousel( {videosList, isModalOpen}:any ) {
     }
 
     return (<>
-        <section>
+        <section className="w-screen flex flex-col justify-center items-center sm:w-auto sm:h-auto">
             <h2>Level {currentIndex + 1}</h2>
-            {currentIndex > 0 && (<button onClick={previousIndex}>Previous</button> )}
-            {currentIndex < videosList.length - 1 && (<button onClick={nextIndex}>Next</button> )}
-            <video autoPlay={false} ref={videoRef} controls={true} src={videosList[currentIndex]}></video>
+            {currentIndex > 0 && (<button style={{backgroundColor: "green"}} className="bg-green-800 mt-12 mb-12" onClick={previousIndex}>Previous</button> )}
+            {currentIndex < videosList.length - 1 &&
+             (<button style={{backgroundColor: "green"}} className="mt-12 mb-12" onClick={nextIndex}>Next</button> )}
+            <video className="md:w-4/5 lg:w-3/5 xl:w-[50%]" autoPlay={false} ref={videoRef} controls={true} src={videosList[currentIndex]}></video>
         </section>
     </>)
 }

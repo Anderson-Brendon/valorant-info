@@ -14,14 +14,14 @@ let endPointcards = endPointsList.map(e =>
 
 export function Home() {
 
-    return (<>
-        <header>
+    return (<div className='grow w-full'>
+        <header className='absolute mt-12 top-0 right-0 left-0'>
             <h1>Valorant info</h1>
         </header>
-        <section className='flex justify-center m-12'>
+        <section className='flex justify-around m-12'>
             {endPointcards}
         </section>
-    </>)
+    </div>)
 }
 
 //<EndPointCard endPointInfo={endPointsList[0]} />

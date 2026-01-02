@@ -4,6 +4,7 @@ function weaponHasVideos(levels: any) {
     return levels[0].streamedVideo != null
 }
 
+
 export function SkinInfo() {
 
     const location = useLocation();

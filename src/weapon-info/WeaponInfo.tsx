@@ -27,7 +27,7 @@ export function WeaponInfo() {
 
     if (loading) return (<Loader />)
 
-    return (<>
+    return (<section className="flex flex-col justify-evenly h-screen">
         <header>
             <h1>{weapon.displayName}</h1>
             <img src={weapon.displayIcon} />
@@ -41,8 +41,7 @@ export function WeaponInfo() {
             <p>Fire mode: {weapon.weaponStats.fireMode ?? "Single mode only"}</p>
             <p>First bullet accuracy: {weapon.weaponStats.firstBulletAccuracy}</p>
         </div>
-        <p> valor do parametro = {uuid}</p>
-    </>)
+    </section>)
 }
 
 //show individual information about a weapon using route parameter
